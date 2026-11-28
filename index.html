@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Birthday Surprise 🎂</title>
+<title>Happy Bday Bava 🎂</title>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Caveat:wght@500;700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg1:#0f1428;--bg2:#2a3a73;--ink:#fff;--mute:#9aa6c8;--gold:#e8c168;--pink:#d6336c;--card:#ffffff14;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -196,4 +196,5 @@ function shoot(){busy=true;const A=$('arrow'),H=$('hrt'),ar=A.getBoundingClientR
  A.addEventListener('pointermove',e=>{if(dragY===null||busy)return;setPull(Math.max(0,Math.min(80,e.clientY-dragY)))});
  A.addEventListener('pointerup',e=>{if(dragY===null)return;e.stopPropagation();const p=pl;dragY=null;if(busy)return;if(p>25){busy=true;shoot()}else if(p<5){autoPull()}else tween(p,0,200)});
  A.addEventListener('click',e=>e.stopPropagation())})();
+if(location.hash!=='#edit')start();
 </script></body></html>
